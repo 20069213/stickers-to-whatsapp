@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ستيكراتي</string>
+    <string name="tagline">ضيف أي باك ستيكرات لواتساب بضغطة واحدة</string>
+    <string name="pick_button">اختار ملف .wastickers</string>
+    <string name="saved_packs">الباكسات المحفوظة</string>
+    <string name="empty_state">لسه مفيش باك محفوظ.\nاختار ملف .wastickers وابدأ.</string>
+    <string name="privacy_note">مفيش إعلانات ولا تتبع. التطبيق بيقرأ الملف اللي تختاره بس.</string>
+    <string name="importing">بيفك الملف...</string>
+    <string name="import_failed">مش قادر أستورد الملف</string>
+    <string name="import_warnings">تم الاستيراد، بس فيه ملاحظات</string>
+    <string name="err_zip">الملف تالف أو مش ملف zip صحيح.</string>
+    <string name="err_no_contents">الملف مش باك ستيكرات صحيح (مفيش ملف contents.json جواه).</string>
+    <string name="err_no_packs">مفيش أي باك جوه الملف.</string>
+    <string name="err_no_picker">مفيش تطبيق ملفات على الجهاز.</string>
+    <string name="ok">تمام</string>
+    <string name="add_to_whatsapp">أضف لواتساب</string>
+    <string name="added">مضاف لواتساب ✓</string>
+    <string name="not_added">لسه متضافش</string>
+    <string name="no_whatsapp">واتساب مش متثبت على الجهاز. ثبته الأول وبعدين جرّب تاني.</string>
+    <string name="add_confirm_hint">هيفتح واتساب. اضغط "إضافة" هناك عشان الباك يظهر في الاستيكرات.</string>
+    <string name="stickers_count">%1$d استيكر</string>
+    <string name="pack_static">ثابت</string>
+    <string name="pack_animated">متحرك</string>
+    <string name="pack_has_sound">فيه أصوات</string>
+    <string name="pack_meta">%1$s • %2$s</string>
+    <string name="pack_meta_three">%1$s • %2$s • %3$s</string>
+    <string name="open_failed">مش قادر أفتح الباك.</string>
+    <string name="warn_sticker_count">عدد الاستيكرات %1$d. واتساب بيقبل من 3 لـ30 بس.</string>
+    <string name="warn_size">الاستيكر %1$s حجمه %2$s أكبر من الحد المسموح.</string>
+    <string name="warn_dims">الاستيكر %1$s مقاسه %2$d×%3$d، والمطلوب 512×512.</string>
+    <string name="warn_sound">الصوت %1$s أكبر من 256KB.</string>
+    <string name="warn_missing">الملف %1$s ناقص جوه الباك.</string>
+    <string name="warn_not_webp">الملف %1$s مش WebP.</string>
+    <string name="warn_sound_ext">الملف %1$s لازم يكون .opus أو .m4a.</string>
+    <string name="warn_tray">مفيش صورة أيقونة للباك، هنستخدم أول استيكر.</string>
+</resources>

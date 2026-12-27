@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="2dp">
+
+    <ImageView
+        android:id="@+id/stickerImage"
+        android:layout_width="match_parent"
+        android:layout_height="88dp"
+        android:contentDescription="@string/saved_packs"
+        android:scaleType="fitCenter" />
+
+    <TextView
+        android:id="@+id/soundBadge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|end"
+        android:text="♪"
+        android:textColor="@color/green"
+        android:textSize="11sp"
+        android:textStyle="bold"
+        android:visibility="gone" />
+</FrameLayout>

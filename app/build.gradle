@@ -1,0 +1,40 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.khalafsaad.stickers'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.khalafsaad.stickers'
+        minSdk 21
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+        def authority = applicationId + '.stickercontentprovider'
+        manifestPlaceholders = [contentProviderAuthority: authority]
+        buildConfigField 'String', 'CONTENT_PROVIDER_AUTHORITY', "\"${authority}\""
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+}

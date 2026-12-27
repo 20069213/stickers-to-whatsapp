@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="green">#128C7E</color>
+    <color name="green_dark">#075E54</color>
+    <color name="bg">#F2F6F5</color>
+    <color name="card">#FFFFFF</color>
+    <color name="text">#0F1F1D</color>
+    <color name="muted">#6C7C7A</color>
+    <color name="warn">#A86200</color>
+    <color name="pill">#E1F0ED</color>
+</resources>
